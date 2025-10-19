@@ -1,0 +1,1 @@
+Design: Dark gradient #0A0A0A→#101828, neon blue #3B82F6, cyan #06B6D4. Font: Inter.

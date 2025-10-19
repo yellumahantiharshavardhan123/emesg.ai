@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-start: #0A0A0A;
+  --bg-end: #101828;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-gradient-to-br from-[var(--bg-start)] to-[var(--bg-end)] text-white font-sans antialiased; 
+}
+
+/******************
+  Glass primitives
+******************/
+.glass {
+  @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-glass;
+}
+
+.glass-strong {
+  @apply bg-white/10 backdrop-blur-xl border border-white/20 shadow-glass;
+}
+
+.text-neon {
+  @apply text-neon-blue;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-xl bg-neon-blue hover:bg-blue-500 text-white px-4 py-2 transition-colors; 
+}
+
+.input {
+  @apply w-full rounded-xl bg-white/5 border border-white/10 px-4 py-2 text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-neon-cyan;
+}

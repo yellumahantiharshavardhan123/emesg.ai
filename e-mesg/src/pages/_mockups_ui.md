@@ -1,0 +1,3 @@
+- Left: Conversations list (glass card)
+- Center: Active chat (glass chat bubbles, neon accents)
+- Right: Vibes feed (media tiles)
